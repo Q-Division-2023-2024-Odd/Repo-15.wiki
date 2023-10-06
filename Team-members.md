@@ -10,8 +10,8 @@
 
 ## STUDENT 2
 
-*Name: Aishwarya Yaranal
-*Address: KLE Technological University
-*Email: 01fe23bec267@kletech.ac.in
-*Interests: Reading Novels and Drawing 
-Github: https://github.com/AishwaryaYaranal 
+* Name: Aishwarya Yaranal
+* Address: KLE Technological University
+* Email: 01fe23bec267@kletech.ac.in
+* Interests: Reading Novels and Drawing 
+* Github: https://github.com/AishwaryaYaranal 
