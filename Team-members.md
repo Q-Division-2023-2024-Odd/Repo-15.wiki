@@ -1,5 +1,5 @@
 # BIODATA 
-## Student 1
+## STUDENT 1
 
 * Name: Mahantesh Hiremath
 * Address: DN Koppa ,Dharwad
