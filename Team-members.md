@@ -15,3 +15,12 @@
 * Email: 01fe23bec267@kletech.ac.in
 * Interests: Reading Novels and Drawing 
 * Github: https://github.com/AishwaryaYaranal 
+
+
+## STUDENT 3
+
+*Name: Dhruva Ramesh Ghodke
+*Address: Anand Nagar, Hubli
+*Email: 01fe23bec260@kletech.ac.in
+*Interests: Playing cricket and exploring new things
+*Github: https://github.com/Dhruvaghodke
