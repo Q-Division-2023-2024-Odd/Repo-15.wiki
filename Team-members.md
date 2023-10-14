@@ -32,3 +32,11 @@
 * *Email id : 01fe23bec265@kletech.ac.in
 * *Interests : Travelling, investigate new things and learning new languages
 * Github: https://github.com/Bhavanipv
+
+
+## STUDENT 5
+* Name: Kartik Umakanth Chikkamath
+* Address: Shivpura colony, near gokul road, Hubli
+* Email: 01fe23bci107@kletech.ac.in
+* Interest: playing, art, and exploring new things
+* Github: http://github.com/Kartik chikkamath
